@@ -1,7 +1,16 @@
-# A Laravel Nova tool for Spatie's laravel-permission library
+# Nova Permission
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/vyuldashev/nova-permission.svg?style=flat-square)](https://packagist.org/packages/vyuldashev/nova-permission)
-[![Total Downloads](https://img.shields.io/packagist/dt/vyuldashev/nova-permission.svg?style=flat-square)](https://packagist.org/packages/vyuldashev/nova-permission)
+A Laravel Nova tool for [spatie/laravel-permission](https://github.com/spatie/laravel-permission): roles and permissions as Nova resources, plus fields for assigning them to users.
+
+Fork of [vyuldashev/nova-permission](https://github.com/vyuldashev/nova-permission), with the same namespace (`Vyuldashev\NovaPermission`).
+
+## Requirements
+
+| | Versions |
+|---|---|
+| PHP | 8.0 or newer |
+| Laravel Nova | 4 and 5 |
+| spatie/laravel-permission | 3 – 6 |
 
 ![screenshot 1](https://raw.githubusercontent.com/vyuldashev/nova-permission/master/docs/user-resource.png)
 
@@ -10,7 +19,7 @@
 You can install the package in to a Laravel app that uses [Nova](https://nova.laravel.com) via composer:
 
 ```bash
-composer require vyuldashev/nova-permission
+composer require concept24/nova-permission
 ```
 
 Go through the [Installation](https://github.com/spatie/laravel-permission#installation) section in order to setup [laravel-permission](https://packagist.org/packages/spatie/laravel-permission).
@@ -57,7 +66,7 @@ public function fields(Request $request)
 }
 ```
 
-Or if you want to attach multiple permissions at once, use `RoleBooleanGroup` and `PermissionBooleanGroup` fields (requires at least Nova 2.6.0):
+Or if you want to attach multiple permissions at once, use `RoleBooleanGroup` and `PermissionBooleanGroup` fields:
 
 ```php
 // ...
@@ -152,3 +161,18 @@ public function tools()
 ## Usage
 
 A new menu item called "Permissions & Roles" will appear in your Nova app after installing this package.
+
+## Versions
+
+| Version | Changes |
+|---|---|
+| 2.0.4 | Works on both Nova 4 and Nova 5 |
+| 2.0.3 | Nova 5 only |
+
+## Credits
+
+Original package: [vyuldashev/nova-permission](https://github.com/vyuldashev/nova-permission).
+
+## License
+
+MIT
