@@ -44,7 +44,7 @@ class RoleSelect extends Select
     /**
      * @param  HasPermissions  $model
      */
-    protected function fillAttributeFromRequest(NovaRequest $request, string $requestAttribute, object $model, string $attribute): void
+    protected function fillAttributeFromRequest(NovaRequest $request, $requestAttribute, $model, $attribute): void
     {
         if (! $request->exists($requestAttribute)) {
             return;
