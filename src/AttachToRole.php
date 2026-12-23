@@ -18,15 +18,13 @@ class AttachToRole extends Action
     /**
      * Perform the action on the given models.
      *
-     * @param  ActionFields  $fields
-     * @param  Collection  $models
      * @return mixed
      */
     public function handle(ActionFields $fields, Collection $models)
     {
 
         $roleObj = new (Role::getModel());
-        $role = $roleObj->find($fields['role']);
+        $role    = $roleObj->find($fields['role']);
 
         foreach ($models as $model) {
             $role->givePermissionTo($model);
@@ -36,7 +34,6 @@ class AttachToRole extends Action
     /**
      * Get the fields available on the action.
      *
-     * @param  NovaRequest  $request
      * @return array
      */
     public function fields(NovaRequest $request)

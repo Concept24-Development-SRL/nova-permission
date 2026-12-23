@@ -1,8 +1,8 @@
 <?php
 
 return [
-    'Roles' => 'Grupos',
-    'Role' => 'Grupo',
+    'Roles'       => 'Grupos',
+    'Role'        => 'Grupo',
     'Permissions' => 'Permissões',
-    'Permission' => 'Permissão',
+    'Permission'  => 'Permissão',
 ];

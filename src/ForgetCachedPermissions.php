@@ -2,20 +2,17 @@
 
 namespace Vyuldashev\NovaPermission;
 
-use Laravel\Nova\Nova;
-use Spatie\Permission\PermissionRegistrar;
-use Illuminate\Support\Str;
-use Illuminate\Http\Request;
 use Closure;
+use Illuminate\Http\Request;
+use Illuminate\Support\Str;
+use Spatie\Permission\PermissionRegistrar;
 
 class ForgetCachedPermissions
 {
     /**
      * Handle the incoming request.
      *
-     * @param  \Illuminate\Http\Request|mixed  $request
-     * @param  \Closure  $next
-     *
+     * @param  Request|mixed  $request
      * @return mixed
      */
     public function handle(Request $request, Closure $next)
@@ -23,8 +20,7 @@ class ForgetCachedPermissions
         $response = $next($request);
 
         if (
-            $request->is('nova-api/*/detach') ||
-            $request->is('nova-api/*/*/attach*/*')
+            $request->is('nova-api/*/detach') || $request->is('nova-api/*/*/attach*/*')
         ) {
             $permissionKey = Str::plural(Str::kebab(class_basename(app(PermissionRegistrar::class)->getPermissionClass())));
 

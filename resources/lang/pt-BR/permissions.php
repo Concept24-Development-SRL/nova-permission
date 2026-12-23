@@ -1,9 +1,9 @@
 <?php
 
 return [
-    'name' => 'Nome',
+    'name'         => 'Nome',
     'display_name' => 'Mostrar como',
-    'guard_name' => 'Autenticador',
-    'created_at' => 'Criado em',
-    'updated_at' => 'Atualizado em',
+    'guard_name'   => 'Autenticador',
+    'created_at'   => 'Criado em',
+    'updated_at'   => 'Atualizado em',
 ];
